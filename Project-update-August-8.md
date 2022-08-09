@@ -1,0 +1,7 @@
+# Project update August 8
+
+## Summary
+
+This week was somewhat more productive than last week.  I spent a significant amount of time finishing [a pull request](https://github.com/Submitty/Submitty/pull/8269) to add ShellCheck linting for Submitty's shell scripts.  This pull request will pave the way for future pull requests to address existing spots with poor code style in Submitty's shell scripts and prevent future changes from introducing further issues.  Work on my [existing pull request](https://github.com/Submitty/Lichen/pull/83) to dockerize Lichen is still stalled while we wait for Dockerhub to respond regarding an account upgrade.  I also have work from the first half of the summer which overhauls the Lichen tokenizers in draft, waiting for the aforementioned Docker pull request to be merged.  My goal is to get both of these merged by the end of the summer.
+
+As with previous weeks, I spent a significant amount of time reviewing code.  In particular, I reviewed three pull requests [[1](https://github.com/Submitty/AnalysisToolsTS/pull/2), [2](https://github.com/Submitty/AnalysisToolsTS/pull/3), and [3](https://github.com/Submitty/AnalysisToolsTS/pull/4)] from one of our Google Summer of Code contributors who is working to replace Submitty's analysis tools.  Next week, I plan to ask Prof. Turner about testing the new analysis tools with a goal of using them in the fall semester.  
